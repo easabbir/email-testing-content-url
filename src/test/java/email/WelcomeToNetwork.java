@@ -1,0 +1,10 @@
+package email;
+
+public class WelcomeToNetwork {
+    public final String emailSubject = "Test - Welcome to Xsolla Partner Network!";
+    public String emailText = "\uD83C\uDF89 Welcome to the Xsolla Partner Network! \uD83C\uDF89 Hey there, John Doe! We're stoked to officially welcome you to the Xsolla Partner Network, a next-generation platform for content creators and game developers to connect and collaborate! \uD83C\uDFAE We're thrilled to be teaming up with you and can't wait to see what you create! \uD83D\uDE80 Get started Get to know the perks of your new home on XPN below \uD83D\uDD11 ⬇️ Play. Promote. Get Paid. Repeat. Collaborate with your favorite game publishers and brands on revenue share campaigns. For every sale you generate, you get a cut of the profits. Check out the latest campaigns. Creator Sites Upgrade your business card to a personalized page that contains all your information in one place: stream, chat, social, tipping, chat quotes, chatbot commands, and audience leaderboards. Channel & Revenue Stats Access in-depth performance analytics to constantly improve your strategy. Check your campaign revenue data and tip revenue at any time. Streamers can easily track channel stats like viewership, follows, and more. Connect to Twitch for: Cloud-based overlays & alerts Boost your content with our intuitive and speedy editor. Unlock easy drag-and-drop, streamlined customization, and real-time alerts powered by Twitch data. Chat bot Our chat bot lives in the cloud. Online or offline, it's chillin' with your viewers. You name it, chat bot can do it: currency, filters, moderation, quotes, alerts, custom commands, and loyalty ranks. Need help? Enjoy the game, and happy creating! Your Xsolla Team Privacy Policy Terms of Use Referral Agreement © 2025, Xsolla (USA), Inc.";
+
+
+    public final String EmailSubjectText = "test mail";
+    public final String EmailBodyText = "this is a test mail";
+}
