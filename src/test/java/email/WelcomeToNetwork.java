@@ -6,5 +6,5 @@ public class WelcomeToNetwork {
 
 
     public final String EmailSubjectText = "test mail";
-    public final String EmailBodyText = "this is a test mail";
+    public final String EmailBodyText = "This is a test mail with working and broken links";
 }
